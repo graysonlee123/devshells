@@ -25,3 +25,13 @@ To specify a named shell:
 ```
 use flake .#<output>
 ```
+
+## Troubleshooting
+
+**Cannot pull a recent update**: Refresh the Flake's metadata:
+
+```shell
+nix flake metadata --refresh github:graysonlee123/devshells
+```
+
+Then eithe re-enter the directory, or run `nix-direnv-reload` while in the shell.
