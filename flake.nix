@@ -14,13 +14,15 @@
           phpPackages.composer
         ];
       };
-      typescript-pnpm = pkgs: {
+      nodejs = pkgs: {
         inherit version;
         packages = with pkgs; [
           nodejs
           pnpm
           typescript
           typescript-language-server
+          biome
+          vitejs
         ];
       };
     };
